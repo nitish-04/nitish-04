@@ -3,7 +3,7 @@
 <!-- ANIMATED HEADER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:06B6D4&height=220&section=header&text=NITISH%20KUMAR&fontSize=55&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Computer%20Science%20%7C%20AI%20%26%20ML%20Developer&descAlignY=60&descSize=17" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:06B6D4&height=220&section=header&text=NITISH%20KUMAR&fontSize=55&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Computer%20Science%20%7C%20AI%20and20ML%20Developer&descAlignY=60&descSize=17" />
 
 <!-- TYPING ANIMATION -->
 
